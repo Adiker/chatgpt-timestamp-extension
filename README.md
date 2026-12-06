@@ -28,7 +28,7 @@ For example, `Sep 19 2026 - 09:41:08` shows the message's date and local time, i
 
 ## Simple and private
 
-The extension runs in your browser, reads existing message timestamp metadata, and adds date labels to the page. It makes no external network requests, includes no analytics, and does not collect or transmit your conversations. Display preferences are saved in the ChatGPT site's local browser storage.
+The extension runs in your browser, reads existing message timestamp metadata, and adds date labels to the page. When the page does not expose a matching timestamp, including in newly created conversations, it may request the current conversation from ChatGPT using your existing session. It keeps only message IDs, roles, and timestamps in memory, and sends no conversation data to another service. It includes no analytics. Display preferences are saved in the ChatGPT site's local browser storage.
 
 The source is available in [content.js](src/content.js), [popup.js](src/popup.js), and [manifest.json](src/manifest.json). The popup uses `activeTab` and `scripting` permissions to read and update your display preferences on the active ChatGPT tab.
 

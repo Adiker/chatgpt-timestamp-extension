@@ -2,25 +2,24 @@
 
 ## ChatGPT Timestamp Extension
 
-**Last updated:** January 2025
+**Last updated:** December 2026
 
 ## Data Collection
 
-This extension does **not collect, store, or transmit any personal data or user information**.
+The extension does not send conversation data to the extension developer or a third-party service.
 
 ## How the Extension Works
 
 The ChatGPT Timestamp Extension:
 
 - Operates entirely within your browser
-- Only reads timestamp data that is already present in ChatGPT's interface
-- Does not access your conversations or messages
-- Does not send any data to external servers
-- Does not use cookies or tracking mechanisms
+- Reads message identifiers, roles, and timestamps from ChatGPT data to display the correct time
+- When needed timestamp data is unavailable in the page, including for newly created conversations, requests the current conversation from ChatGPT using the existing authenticated session. The response can contain conversation text; the extension retains only identifiers, roles, and timestamps in memory and does not persist the response or session token
+- Uses no analytics or tracking; display preferences are saved in the ChatGPT site's local browser storage
 
 ## Permissions
 
-This extension requires no special permissions and only runs on ChatGPT websites (chatgpt.com and chat.openai.com) to display timestamps.
+This extension runs on ChatGPT websites (chatgpt.com and chat.openai.com). It uses the activeTab and scripting permissions for its settings popup.
 
 ## Third-Party Services
 

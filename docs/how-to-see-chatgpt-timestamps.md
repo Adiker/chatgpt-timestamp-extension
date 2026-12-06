@@ -64,7 +64,7 @@ This project is a browser extension for the ChatGPT website. It does not modify 
 
 ### Does it send my conversations to another service?
 
-No. The extension reads timestamp metadata already available in the page, adds labels locally, and saves display preferences in local browser storage. It includes no analytics and makes no external network requests. You can inspect [the timestamp code](../src/content.js), [popup settings code](../src/popup.js), and [declared permissions](../src/manifest.json).
+No. The extension adds labels locally and saves display preferences in local browser storage. When needed timestamp data is unavailable in the page, including in newly created conversations, it may request the current conversation from ChatGPT using your existing session; it retains only message identifiers, roles, and timestamps in memory. It sends no conversation data to another service and includes no analytics. You can inspect [the timestamp code](../src/content.js), [popup settings code](../src/popup.js), and [declared permissions](../src/manifest.json).
 
 ## If timestamps are missing
 
